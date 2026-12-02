@@ -101,7 +101,7 @@ class Box {
 
     this.body.createFixture(planck.Box(physicalSize/2, physicalSize/2), {
       density: 1.0,
-      friction: 0.5,
+      friction: 0.9,
       restitution: 1
     });
   }
