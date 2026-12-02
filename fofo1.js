@@ -10,7 +10,7 @@ let dropDelay = 100;
 let world;
 
 function setup() {
-  createCanvas(1350, 270); 
+  createCanvas(1350, 380); 
   frameRate(30);
   
   // 🎯 1. Возвращаем нормальную гравитацию (как в Processing)
