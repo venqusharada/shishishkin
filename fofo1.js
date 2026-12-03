@@ -118,9 +118,9 @@ class Box {
     noStroke();
     
     if (this.type === 0) {
-      textFont('Helvetica'); 
+      textFont('MyFontDynamic'); // 🏀 Используем первый шрифт
     } else {
-      textFont('Impact');    
+      textFont('MyFontStatic');  // 🧱 Используем второй шрифт
     }
 
     textSize(this.size);
